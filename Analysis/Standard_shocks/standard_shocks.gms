@@ -72,10 +72,10 @@ $FOR1 {shock} in [
 
   # # Offentligt forbrug
   # "Offentligt_forbrug",
-  "Offentlig_varekoeb",
-  "Offentlig_Beskaeftigelse",
+  # "Offentlig_varekoeb",
+  # "Offentlig_Beskaeftigelse",
   # "Offentlig_loen",
-  "Offentlige_investeringer",
+  # "Offentlige_investeringer",
 
   # # Offentlige overførsler
   # "Skattepligtig_indkomstoverforsel",
@@ -99,24 +99,24 @@ $FOR1 {shock} in [
   # "Energiafgift",
   # "Forbrugsafgift",
   # "Afgift_erhverv",
-  "Overforsel_privat", # Lump sum skat
+  # "Overforsel_privat", # Lump sum skat
 
   # Udland
-  "Eksportmarkedsvaekst",
-  "Importpris",
+  # "Eksportmarkedsvaekst",
+  # "Importpris",
   # "Eksportkonkurrerende_priser",
   # "Oliepris",
-  "Udenlandske_priser",
-  "Rente",
+  # "Udenlandske_priser",
+  # "Rente",
 
   # Øvrige udbudsstød
-  "Arbejdsudbud_beskaeftigelse",
+  # "Arbejdsudbud_beskaeftigelse",
   # "Arbejdsudbud_timer",
   # "Arbejdsudbud_timer_kohort_30",
   # "Arbejdsudbud_timer_alder_30",
   # "Befolkning",
-  "KapitalProd",
-  "ArbejdsProd",
+  # "KapitalProd",
+  # "ArbejdsProd",
 
   # # Risiko-præmier
   # "VirkDisk",
