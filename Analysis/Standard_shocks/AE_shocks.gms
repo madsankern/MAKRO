@@ -4,7 +4,7 @@
 # OBS: HER ER KODEN TIL EN DEL FORSKELLIGE STØD
 # KUN DE STØD DER IKKE ER KOMMENTERET UD ER OPDATERET OG TESTET PÅ DENNE VERSION AF MAKRO!!!
 
-$SETLOCAL add_supply_effects 1;
+$SETLOCAL add_supply_effects 1; # madfra: option for keeping labour force supply effects in model
 
 $onDotL # Allow implicit .l suffix
 $SETLOCAL shock_year 2030;
@@ -89,7 +89,7 @@ $FOR1 {shock} in [
   # "Produktionssubsidier",
 
   # Skatter
-  "Bundskat",
+  # "Bundskat",
   # "AM_bidrag",
   # "Grundskyld",
   # "Ejendomsvaerdiskat",
@@ -105,7 +105,7 @@ $FOR1 {shock} in [
 
   # Udland
   # "Eksportmarkedsvaekst",
-  # "Importpris",
+  "Importpris",
   # "Eksportkonkurrerende_priser",
   # "Oliepris",
   # "Udenlandske_priser",
@@ -167,9 +167,9 @@ $FOR1 {shock} in [
   # and a dummy indicating whether or not to include a public tax reaction function.
   # --------------------------------------------------------------------------------------------------------------------
   $FOR2 {variation_label}, {shock_profile}, {tax_reaction} in [
-    # ("midl", "AR_profile", 1), # Midlertidige stød aftrappet lineært over 4 år
+   ("midl", "AR_profile", 0), # Midlertidige stød aftrappet lineært over 4 år
     # ("perm", "permanent_profile", 1), # Permanente skatte-finansierede stød
-    ("ufin", "permanent_profile", 0), # Permanente ufinansierede stød
+    # ("ufin", "permanent_profile", 0), # Permanente ufinansierede stød
     # ("blip", "blip_profile", 1), # 1-periode stød
   ]:
   # --------------------------------------------------------------------------------------------------------------------
